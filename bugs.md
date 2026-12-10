@@ -28,7 +28,7 @@
   - **Бэкенд (`/call-back.php`):** отсутствует серверная валидация параметра `phone` (возвращает `200 OK` для 13-значного номера).
 - **Вложения:**
 
-<img width="764" height="665" alt="image" src="https://github.com" />
+<img width="764" height="665" alt="image" src="https://github.com/user-attachments/assets/e1a25133-1482-4fe3-b66f-a68a03baec2c" />
 
 ---
 
