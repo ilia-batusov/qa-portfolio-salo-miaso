@@ -46,7 +46,7 @@
   - **Бэкенд:** скрипт `offer.php` принимает POST-запрос с пробелами и невалидными данными со статусом `200 OK` без серверной фильтрации.
 - **Вложения:**
 
-<img width="638" height="447" alt="image" src="https://github.com" />
+<img width="638" height="447" alt="image" src="https://github.com/user-attachments/assets/c4fa8517-1937-4d34-b4da-a468a8eb004d" />
 
 ---
 
@@ -66,7 +66,7 @@
   - **Фронтенд:** в файле `aw-script.js?version=50` (строки 814–836) обработчик `btnSubmit.on('click')` при прохождении валидации сразу инициирует асинхронный запрос `$.ajax` на `/assets/alterweb/send/call-back.php`, не блокируя кнопку отправки (`<div class="btn submit aw-lead">`) и не проверяя состояние выполнения предыдущего запроса. При медленном соединении или двойном клике отправляется несколько идентичных POST-запросов.
 - **Вложения:**
 
-<img width="869" height="622" alt="image" src="https://github.com" />
+<img width="869" height="622" alt="image" src="https://github.com/user-attachments/assets/b9333d16-7537-4ea8-a235-6942f55e66f9" />
 
 ---
 
@@ -84,7 +84,7 @@
   - *Примечание:* аналогичное поведение воспроизводится при вводе в поле «Ваше имя» только пробелов (`"   "`).
 - **Вложения:**
 
-<img width="764" height="697" alt="image" src="https://github.com" />
+<img width="764" height="697" alt="image" src="https://github.com/user-attachments/assets/5d054c29-8e79-42f8-a3bb-697e48af2367" />
 
 ---
 
@@ -102,7 +102,7 @@
   - **Бэкенд:** серверный обработчик `offer.php` принимает POST-запрос с некорректно удалённой датой доставки (`2030-12-26`) со статусом `200 OK` без серверной валидации диапазона дат.
 - **Вложения:**
 
-<img width="977" height="826" alt="image" src="https://github.com" />
+<img width="977" height="826" alt="image" src="https://github.com/user-attachments/assets/94b84ec8-d158-44bf-a700-38c7f9c0e495" />
 
 ---
 
@@ -121,9 +121,7 @@
   - Дополнительно срез `d.slice(0, 11)` рассчитан на 11-значный формат (РФ) вместо 12-значного формата Республики Беларусь (`+375 XX XXX-XX-XX`), из-за чего у белорусских номеров отрезается последняя цифра и захватывается код оператора.
 - **Вложения:**
 
-<img width="980" height="524" alt="image" src="https://github.com" />
-
----
+<img width="980" height="524" alt="image" src="https://github.com/user-attachments/assets/f54c31d8-93b3-4e8a-86f8-1d95a7e26c7e" />
 
 ---
 
@@ -141,7 +139,7 @@
   - **Бэкенд (Network):** скрипт `/review.php` не валидирует пустое/пробельное поле `msg` на стороне сервера и возвращает статус `200 OK`.
 - **Вложения:**
 
-<img width="986" height="526" alt="image" src="https://github.com" />
+<img width="986" height="526" alt="image" src="https://github.com/user-attachments/assets/00c76550-d00d-48ef-a8a9-1f46777c3d1d" />
 
 ---
 
@@ -158,7 +156,7 @@
   - Дополнительно на те же кнопки `.plus` и `.minus` в этом же файле навешан второй дублирующий обработчик (строки 244–258), что вызывает конфликт при расчёте шага.
 - **Вложения:**
 
-<img width="1652" height="899" alt="image" src="https://github.com" />
+<img width="1652" height="899" alt="image" src="https://github.com/user-attachments/assets/82879599-ed0b-42f8-a7ef-50ca2771e61b" />
 
 ---
 
@@ -176,7 +174,7 @@
   - При следующем клике на `.minus` условие проверки минимального порога `minWeight < newWeight` (`0.6 < 0.6000000000000001`) вычисляется как `true`, что позволяет уменьшить вес товара ещё на один шаг (до `0.4000000000000001`), пробив нижнюю границу `minWeight = 0.6`.
 - **Вложения:**
 
-<img width="1663" height="907" alt="image" src="https://github.com" />
+<img width="1663" height="907" alt="image" src="https://github.com/user-attachments/assets/c7b712d0-c9b0-483c-a95e-76bb3f52c11b" />
 
 ---
 
@@ -193,7 +191,7 @@
   - **Бэкенд (CMS):** для ресурса `/kategorii/` не назначен шаблон вывода списка товаров и не настроен 301-редирект на `/katalog`.
 - **Вложения:**
 
-<img width="1676" height="924" alt="image" src="https://github.com" />
+ <img width="1676" height="924" alt="image" src="https://github.com/user-attachments/assets/b8f414cd-782c-4308-8e53-027d44d4856f" />
 
 ---
 
@@ -208,7 +206,7 @@
   - **Фронтенд (HTML / CSS):** на странице отзывов (`/otzyivyi/`) нарушена иерархия DOM-дерева — тег `<footer id="footer">` (стиль `footer` в `/assets/alterweb/css/style.min.css?version=4.2.5`, строки 950–956) вложен внутрь контентной секции `<section id="payment__delivery">` вместо размещения на верхнем уровне внутри `<body>`. Из-за несогласованности высоты контейнеров сетки отзывов (`.aw-reviews-list`) и позиционирования `footer` (`position: relative; padding-top: 40px`) блок подвала смещается вверх и перекрывает карточки отзывов и пагинацию (`.pagination__page`).
 - **Вложения:**
 
-<img width="1659" height="920" alt="image" src="https://github.com" />
+<img width="1659" height="920" alt="image" src="https://github.com/user-attachments/assets/3cdafc32-f30a-4b95-bbc3-3103627696cd" />
 
 ---
 
@@ -224,7 +222,7 @@
   - **Фронтенд (HTML / CMS):** в статическом HTML-шаблоне главной страницы (блоки преимуществ и «Как мы работаем») были зашиты неактуальные текстовые значения («от 80 BYN»), которые не были обновлены сразу при изменении бизнес-правил расчёта доставки на порог `120 BYN`.
 - **Вложения:**
 
-<img width="1665" height="908" alt="image" src="https://github.com" />
+<img width="1665" height="908" alt="image" src="https://github.com/user-attachments/assets/b5b7ed8a-bd8a-41f6-9cb1-888376d229f5" />
 
 ---
 
@@ -241,7 +239,7 @@
   - **Сеть (Network):** браузер кодирует `"` в URL-формат `%22` и запрашивает на сервере файл `5.jpg%22`, из-за чего возникает ошибка `404 Not Found`. При удалении `&quot;` через DevTools (Elements) изображение корректно загружается.
 - **Вложения:**
 
-<img width="1662" height="918" alt="image" src="https://github.com" />
+<img width="1662" height="918" alt="image" src="https://github.com/user-attachments/assets/bb8d84b2-9c61-46ee-b865-376394fcbf22" />
 
 ---
 
@@ -257,5 +255,5 @@
   - **Бэкенд / Сервер:** по указанному пути `/assets/alterweb/img/favicon/` на сервере физически отсутствует файл `site.webmanifest` (веб-сервер возвращает статус `404 Not Found`).
 - **Вложения:**
 
-<img width="804" height="612" alt="image" src="https://github.com" />
+<img width="804" height="612" alt="image" src="https://github.com/user-attachments/assets/5371fd73-677f-49e7-8474-a5edd51bdfc7" />
 
